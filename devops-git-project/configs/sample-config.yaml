@@ -1,0 +1,34 @@
+# =============================================
+# sample-config.yaml
+# Sample project configuration file
+# =============================================
+
+project:
+  name: devops-git-project
+  version: "1.0.0"
+  description: "Version-Controlled DevOps Project with Git"
+  author: "DevOps Intern"
+
+git:
+  default_branch: main
+  dev_branch: dev
+  feature_prefix: "feature/"
+  hotfix_prefix: "hotfix/"
+  tag_prefix: "v"
+
+branches:
+  protected:
+    - main
+    - dev
+  require_pr: true
+  require_reviews: 1
+
+deploy:
+  environment: production
+  branch: main
+  auto_deploy: false
+
+notifications:
+  on_merge: true
+  on_deploy: true
+  on_failure: true

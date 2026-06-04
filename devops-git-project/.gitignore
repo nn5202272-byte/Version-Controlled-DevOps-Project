@@ -1,0 +1,93 @@
+# ===========================
+# OS Generated Files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# IDE / Editor Files
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ===========================
+# Logs
+# ===========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================
+# Dependencies
+# ===========================
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# ===========================
+# Build Outputs
+# ===========================
+dist/
+build/
+out/
+target/
+*.class
+*.jar
+*.war
+
+# ===========================
+# Secrets & Credentials
+# ===========================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+secrets.yaml
+credentials.json
+
+# ===========================
+# Terraform
+# ===========================
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# ===========================
+# Docker
+# ===========================
+.dockerignore
+
+# ===========================
+# Ansible
+# ===========================
+*.retry
+
+# ===========================
+# Temp Files
+# ===========================
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
